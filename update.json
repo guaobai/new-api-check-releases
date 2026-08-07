@@ -2,8 +2,8 @@
     "schemaVersion":  1,
     "name":  "NewAPI 渠道自动签到助手",
     "version":  "0.1.54",
-    "publishedAt":  "2026-08-07T08:35:32Z",
-    "filesBaseUrl":  "releases/0.1.54/",
+    "publishedAt":  "2026-08-07T08:44:33Z",
+    "filesBaseUrl":  "https://raw.githubusercontent.com/guaobai/new-api-check-releases/v0.1.54/releases/0.1.54/",
     "files":  [
                   {
                       "path":  "manifest.json",
