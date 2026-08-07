@@ -1,19 +1,19 @@
 {
     "schemaVersion":  1,
     "name":  "NewAPI 渠道自动签到助手",
-    "version":  "0.1.55",
-    "publishedAt":  "2026-08-07T13:56:18Z",
-    "filesBaseUrl":  "https://raw.githubusercontent.com/guaobai/new-api-check-releases/v0.1.55/releases/0.1.55/",
+    "version":  "0.1.56",
+    "publishedAt":  "2026-08-07T19:14:36Z",
+    "filesBaseUrl":  "https://raw.githubusercontent.com/guaobai/new-api-check-releases/v0.1.56/releases/0.1.56/",
     "files":  [
                   {
                       "path":  "manifest.json",
                       "size":  914,
-                      "sha256":  "6d80300cfdd80aface7e3df18eb6d3500e56497fd7d119100631d0f5c9009144"
+                      "sha256":  "7ad86a563b2d399c57ad95cd07b576c4c7efecc044b1f726317d9bc2d6f59fc8"
                   },
                   {
                       "path":  "background.js",
-                      "size":  382175,
-                      "sha256":  "cc1fa20ced5a99f0923eab2086823bb97cda2111702cb0eef8efa8ece5bd4dc3"
+                      "size":  382269,
+                      "sha256":  "4dd184a1925fe3869c8c4c918f7b61a24881ae5527b654b924dbb164435a4800"
                   },
                   {
                       "path":  "test-driver.html",

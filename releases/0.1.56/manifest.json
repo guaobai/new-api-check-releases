@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "NewAPI 渠道自动签到助手",
+  "version": "0.1.56",
+  "description": "从 NewAPI 渠道表接收标签任务，逐个打开渠道站点并使用当前浏览器会话执行每日签到。",
+  "permissions": [
+    "sidePanel",
+    "tabs",
+    "storage",
+    "scripting",
+    "cookies",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/new-api-channel-bridge.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["test-driver.html", "test-driver.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "action": {
+    "default_title": "NewAPI 渠道自动签到助手"
+  }
+}
