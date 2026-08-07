@@ -1,0 +1,58 @@
+{
+    "schemaVersion":  1,
+    "name":  "NewAPI 渠道自动签到助手",
+    "version":  "0.1.54",
+    "publishedAt":  "2026-08-07T08:35:32Z",
+    "filesBaseUrl":  "releases/0.1.54/",
+    "files":  [
+                  {
+                      "path":  "manifest.json",
+                      "size":  914,
+                      "sha256":  "63eb2afe9b02621367af8df7af79a15a5e878950cbca7191944056399ff76c7f"
+                  },
+                  {
+                      "path":  "background.js",
+                      "size":  382175,
+                      "sha256":  "cc1fa20ced5a99f0923eab2086823bb97cda2111702cb0eef8efa8ece5bd4dc3"
+                  },
+                  {
+                      "path":  "test-driver.html",
+                      "size":  915,
+                      "sha256":  "73e90f83789acd1b61421337f138bc413edd391e29da6bcf3c621b0d3a2e5125"
+                  },
+                  {
+                      "path":  "test-driver.js",
+                      "size":  2685,
+                      "sha256":  "a1ea88b7b4e7d8828dcd78a065f52be7c91d8127907f5b49136aab021728a8fe"
+                  },
+                  {
+                      "path":  "content/new-api-channel-bridge.js",
+                      "size":  3274,
+                      "sha256":  "d9d6f54ce2ca234d4bf4f71c6c06fa843710e59893940e470aed5cb3e003a76c"
+                  },
+                  {
+                      "path":  "sidepanel/sidepanel.html",
+                      "size":  5253,
+                      "sha256":  "7e0e9da043447821e42191135b4fd96cba09f610185d173bce50ba6b8985dbc8"
+                  },
+                  {
+                      "path":  "sidepanel/sidepanel.css",
+                      "size":  7649,
+                      "sha256":  "16410560158c263b97bad0a70e0473723b89b97116115d44d70b098a46f408c2"
+                  },
+                  {
+                      "path":  "sidepanel/sidepanel.js",
+                      "size":  33785,
+                      "sha256":  "953dd68ad18edd4596acf44c2e31e773b3144f093cb2deb20e4589682bb4682a"
+                  },
+                  {
+                      "path":  "sidepanel/updater.js",
+                      "size":  15965,
+                      "sha256":  "d13e7770de2a42a08b6813fd370e975302fb3258ac0fab78681904debe59fb5a"
+                  }
+              ],
+    "deletePaths":  [
+                        "install-update-helper.cmd",
+                        "native-host"
+                    ]
+}
