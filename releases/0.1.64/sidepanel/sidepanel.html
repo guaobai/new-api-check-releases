@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NewAPI 渠道自动签到助手</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>渠道自动签到</h1>
+      <p id="job-subtitle">等待 NewAPI 渠道表发送任务</p>
+      <p id="panel-version" class="panel-version">版本 -</p>
+    </div>
+    <div class="header-actions">
+      <button id="btn-credentials" type="button">登录账号</button>
+      <button id="btn-stop" class="danger" type="button" disabled>停止</button>
+      <button id="btn-check-update" type="button" disabled>检测更新</button>
+      <button id="btn-refresh" type="button" title="刷新状态" aria-label="刷新状态">刷新</button>
+      <button id="btn-clear" type="button" title="清空结果" aria-label="清空结果">清空</button>
+    </div>
+  </header>
+
+  <section id="extension-update" class="extension-update" hidden>
+    <div class="extension-update-copy">
+      <strong id="extension-update-title">检测更新</strong>
+      <p id="extension-update-message"></p>
+    </div>
+  </section>
+
+  <main>
+    <section class="summary">
+      <div class="metric">
+        <span class="metric-label">标签</span>
+        <strong id="metric-tag">-</strong>
+      </div>
+      <div class="metric">
+        <span class="metric-label">进度</span>
+        <strong id="metric-progress">0/0</strong>
+      </div>
+      <div class="metric">
+        <span class="metric-label">状态</span>
+        <strong id="metric-status">空闲</strong>
+      </div>
+    </section>
+
+    <section class="task-actions">
+      <button id="btn-batch" class="primary" type="button" disabled>批量签到</button>
+      <button id="btn-continue-page" class="primary" type="button" disabled>
+        继续签到（打开网页）
+      </button>
+    </section>
+
+    <section id="batch-summary" class="batch-summary" hidden>
+      <div class="section-title">
+        <h2>批量结果</h2>
+      </div>
+      <div class="summary-grid">
+        <div>
+          <span>签到</span>
+          <strong id="batch-total">0</strong>
+        </div>
+        <div>
+          <span>批量完成</span>
+          <strong id="batch-completed">0</strong>
+        </div>
+        <div>
+          <span>新签到</span>
+          <strong id="batch-success">0</strong>
+        </div>
+        <div>
+          <span>已签</span>
+          <strong id="batch-already">0</strong>
+        </div>
+        <div>
+          <span>未开启</span>
+          <strong id="batch-disabled">0</strong>
+        </div>
+        <div>
+          <span>未登录</span>
+          <strong id="batch-unauthenticated">0</strong>
+        </div>
+        <div>
+          <span>失败</span>
+          <strong id="batch-failed">0</strong>
+        </div>
+        <div>
+          <span>待打开网页</span>
+          <strong id="batch-pending">0</strong>
+        </div>
+        <div>
+          <span>静默完成</span>
+          <strong id="batch-silent-completed">0</strong>
+        </div>
+        <div>
+          <span>仍需人工</span>
+          <strong id="batch-manual-pending">0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>结果</h2>
+      </div>
+      <div id="result-list" class="list empty">暂无结果</div>
+    </section>
+  </main>
+
+  <dialog id="credential-dialog">
+    <div class="dialog-header">
+      <div>
+        <h2>登录账号</h2>
+        <p>仅保存在当前浏览器插件本机数据中，不同步到 NewAPI。</p>
+      </div>
+      <button id="btn-close-credentials" type="button" aria-label="关闭">关闭</button>
+    </div>
+
+    <form id="credential-form">
+      <label>
+        <span>站点</span>
+        <input
+          id="credential-origin"
+          type="text"
+          inputmode="url"
+          placeholder="https://example.com"
+          autocomplete="off"
+          required
+        >
+      </label>
+      <label>
+        <span>账号</span>
+        <input
+          id="credential-username"
+          type="text"
+          autocomplete="off"
+          required
+        >
+      </label>
+      <label>
+        <span>密码</span>
+        <input
+          id="credential-password"
+          type="password"
+          autocomplete="new-password"
+          placeholder="编辑时留空表示保留原密码"
+        >
+      </label>
+      <div class="credential-form-actions">
+        <button id="btn-save-credential" class="primary" type="submit">保存</button>
+        <button id="btn-delete-credential" class="danger" type="button" hidden>删除</button>
+        <button id="btn-new-credential" type="button">新建</button>
+      </div>
+      <p id="credential-message" class="credential-message" hidden></p>
+    </form>
+
+    <section class="credential-list-section">
+      <div class="section-title">
+        <h2>已保存站点</h2>
+        <span id="credential-count" class="meta">0</span>
+      </div>
+      <div id="credential-list" class="credential-list empty">暂无登录账号</div>
+    </section>
+  </dialog>
+
+  <script src="updater.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,19 +1,19 @@
 {
     "schemaVersion":  1,
     "name":  "NewAPI 渠道自动签到助手",
-    "version":  "0.1.58",
-    "publishedAt":  "2026-08-10T13:10:29Z",
-    "filesBaseUrl":  "https://raw.githubusercontent.com/guaobai/new-api-check-releases/v0.1.58/releases/0.1.58/",
+    "version":  "0.1.64",
+    "publishedAt":  "2026-08-14T07:27:03Z",
+    "filesBaseUrl":  "https://raw.githubusercontent.com/guaobai/new-api-check-releases/v0.1.64/releases/0.1.64/",
     "files":  [
                   {
                       "path":  "manifest.json",
                       "size":  914,
-                      "sha256":  "d6a36258b9ef0513d060557ec2e720d87b2735fffb2de8a2b498701c7424d09e"
+                      "sha256":  "f72e2b2f8416f1b2d6aa7a1acff3de5b68786a7b016d656a6ccd61de900b9bea"
                   },
                   {
                       "path":  "background.js",
-                      "size":  409878,
-                      "sha256":  "7ca2228104c72bbb9417b688809ffc296c656bc821b6093ccc4db13c603a241e"
+                      "size":  428509,
+                      "sha256":  "db746eb55cc14c13c13f038776b1987d66d8c041a41c89a313eac233e94ffbcb"
                   },
                   {
                       "path":  "test-driver.html",
@@ -42,8 +42,8 @@
                   },
                   {
                       "path":  "sidepanel/sidepanel.js",
-                      "size":  33868,
-                      "sha256":  "8073c88e27a8b6728e93179fe21c09e402d095afa1da7a0e0eca266fd4df8623"
+                      "size":  33001,
+                      "sha256":  "f1cc975af1b12af164ec730f86cb69526f7ef2c33c088ba665f4600db9a6b157"
                   },
                   {
                       "path":  "sidepanel/updater.js",
